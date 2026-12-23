@@ -1,0 +1,23 @@
+{
+  "formato": 1,
+  "aplicativo": "IR Sem Mistério",
+  "versao": "V10",
+  "codigoVersao": 10,
+  "exercicio": 2026,
+  "anoCalendario": 2025,
+  "dataPacote": "2026-12-21",
+  "fonteOficial": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+  "urlVerificacao": "https://rogeriobizzocchi.github.io/ir-sem-misterio-atualizacoes/versao.json",
+  "novidades": [
+    "Área de versões e atualizações.",
+    "Dados anuais separados da programação principal.",
+    "Progresso do preenchimento assistido separado por exercício."
+  ],
+  "historico": [
+    {"versao": "V09", "descricao": "17 atalhos para serviços oficiais."},
+    {"versao": "V08", "descricao": "Glossário com 117 termos e exemplos."},
+    {"versao": "V07", "descricao": "Exportação da lista de documentos em texto e compartilhamento."},
+    {"versao": "V06", "descricao": "Lista personalizada de documentos e progresso salvo."},
+    {"versao": "V05", "descricao": "Navegação entre pesquisa, guia visual e preenchimento assistido."}
+  ]
+}
