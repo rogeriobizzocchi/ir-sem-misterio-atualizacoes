@@ -1,21 +1,25 @@
 {
   "formato": 1,
   "aplicativo": "IR Sem Mistério",
-  "versao": "V12",
-  "codigoVersao": 12,
+  "versao": "V13",
+  "codigoVersao": 13,
   "exercicio": 2026,
   "anoCalendario": 2025,
-  "dataPacote": "2026-12-23",
+  "dataPacote": "2026-12-26",
   "fonteOficial": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
   "urlVerificacao": "https://rogeriobizzocchi.github.io/ir-sem-misterio-atualizacoes/versao.json",
- "novidades": [
-    "Guia de preenchimento com linguagem mais intuitiva.",
-    "Preparação do botão Atualizar agora para a Google Play."
-],
+  "novidades": [
+    "Nova tonalidade azul na interface do aplicativo.",
+    "Melhoria da apresentação visual."
+  ],
   "historico": [
     {
-    "versao": "V11",
-    "descricao": "Nova identidade visual IR Fácil e novo ícone Android."
+      "versao": "V12",
+      "descricao": "Guia de preenchimento mais intuitivo e preparação do botão Atualizar agora para a Google Play."
+    },
+    {
+      "versao": "V11",
+      "descricao": "Nova identidade visual IR Fácil e novo ícone Android."
     },
     {
       "versao": "V10",
