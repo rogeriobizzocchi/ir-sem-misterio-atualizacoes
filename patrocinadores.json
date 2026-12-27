@@ -3,13 +3,13 @@
   "modoDemonstracao": false,
   "atualizacaoOnline": false,
   "patrocinadores": [
-    {
+   {
       "zona": "oeste",
-      "nome": "",
-      "endereco": "",
-      "whatsapp": "",
-      "ativo": false
-    },
+      "nome": "Grupo Zloti",
+      "endereco": "Rua Marapuama, 107 - Alto da Lapa, São Paulo/SP",
+      "whatsapp": "551137776247",
+      "ativo": true
+},
     {
       "zona": "leste",
       "nome": "",
