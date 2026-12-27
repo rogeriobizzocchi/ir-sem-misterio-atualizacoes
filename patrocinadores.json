@@ -1,0 +1,35 @@
+{
+  "formato": 1,
+  "modoDemonstracao": false,
+  "atualizacaoOnline": false,
+  "patrocinadores": [
+    {
+      "zona": "oeste",
+      "nome": "",
+      "endereco": "",
+      "whatsapp": "",
+      "ativo": false
+    },
+    {
+      "zona": "leste",
+      "nome": "",
+      "endereco": "",
+      "whatsapp": "",
+      "ativo": false
+    },
+    {
+      "zona": "norte",
+      "nome": "",
+      "endereco": "",
+      "whatsapp": "",
+      "ativo": false
+    },
+    {
+      "zona": "sul",
+      "nome": "",
+      "endereco": "",
+      "whatsapp": "",
+      "ativo": false
+    }
+  ]
+}
