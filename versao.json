@@ -1,8 +1,8 @@
 {
   "formato": 1,
   "aplicativo": "IR Sem Mistério",
-  "versao": "V18",
-  "codigoVersao": 18,
+  "versao": "V19",
+  "codigoVersao": 19,
   "publicadoNaPlayStore": true,
   "exercicio": 2027,
   "anoCalendario": 2026,
@@ -10,11 +10,14 @@
   "fonteOficial": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
   "urlVerificacao": "https://rogeriobizzocchi.github.io/ir-sem-misterio-atualizacoes/versao.json",
   "novidades": [
-    "Correção da rolagem automática do Guia de Preenchimento.",
-    "Correção da rolagem automática do Preenchimento Assistido.",
-    "Melhoria da navegação em computadores e celulares."
+    "Atualização do logotipo do cabeçalho para a identidade visual grafite.",
+    "Padronização da identidade visual entre o aplicativo e a Google Play."
   ],
   "historico": [
+    {
+      "versao": "V18",
+      "descricao": "Correção da rolagem automática do Guia de Preenchimento e do Preenchimento Assistido, com melhoria da navegação em computadores e celulares."
+    },
     {
       "versao": "V17",
       "descricao": "Inclusão de 30 ícones ilustrativos, melhoria da acessibilidade visual, suporte a logotipos dos patrocinadores e mensagem automática pelo WhatsApp."
