@@ -1,19 +1,36 @@
 {
   "formato": 1,
   "aplicativo": "IR Sem Mistério",
-  "versao": "V14",
-  "codigoVersao": 14,
+  "versao": "V18",
+  "codigoVersao": 18,
   "publicadoNaPlayStore": true,
-  "exercicio": 2026,
-  "anoCalendario": 2025,
-  "dataPacote": "2026-12-26",
-  "fonteOficial": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+  "exercicio": 2027,
+  "anoCalendario": 2026,
+  "dataPacote": "2026-12-29",
+  "fonteOficial": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
   "urlVerificacao": "https://rogeriobizzocchi.github.io/ir-sem-misterio-atualizacoes/versao.json",
   "novidades": [
-    "Correção de falha na inicialização do aplicativo.",
-    "Melhoria da estabilidade do aplicativo."
+    "Correção da rolagem automática do Guia de Preenchimento.",
+    "Correção da rolagem automática do Preenchimento Assistido.",
+    "Melhoria da navegação em computadores e celulares."
   ],
   "historico": [
+    {
+      "versao": "V17",
+      "descricao": "Inclusão de 30 ícones ilustrativos, melhoria da acessibilidade visual, suporte a logotipos dos patrocinadores e mensagem automática pelo WhatsApp."
+    },
+    {
+      "versao": "V16",
+      "descricao": "Nova identidade visual grafite, publicidade regional rotativa, contato por WhatsApp e melhoria das descrições dos guias."
+    },
+    {
+      "versao": "V15",
+      "descricao": "Preparação da atualização para o IRPF 2027, ano-calendário 2026."
+    },
+    {
+      "versao": "V14",
+      "descricao": "Correção de falha na inicialização do aplicativo e manutenção do visual azul."
+    },
     {
       "versao": "V13",
       "descricao": "Nova tonalidade azul e melhoria da apresentação visual."
